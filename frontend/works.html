@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work | CodeWave Technologies</title>
+    <meta name="description" content="Explore our portfolio of premium software development projects across various industries.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.svg" alt="CodeWave Logo" class="logo-icon">
+                <span class="logo-text">CodeWave</span>
+                <span class="logo-tech">Technologies</span>
+            </a>
+            
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="works.html" class="nav-link active">Works</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="nav-cta">Start Project <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Works Hero -->
+    <section class="page-hero works-hero">
+        <div class="page-hero-bg">
+            <canvas id="works-canvas"></canvas>
+            <div class="gradient-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Our Work</span>
+                </div>
+                
+                <h1 class="page-hero-title">
+                    <span class="title-line">Portfolio of</span>
+                    <span class="title-line highlight">
+                        <span class="highlight-text">Digital Excellence</span>
+                        <svg class="highlight-underline" width="100%" height="12">
+                            <path d="M0,6 Q50,12 100,6" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </span>
+                </h1>
+                
+                <p class="page-hero-subtitle">
+                    Explore our collection of innovative projects that have transformed businesses 
+                    and created exceptional digital experiences.
+                </p>
+                
+                <div class="works-filter">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud Solutions</button>
+                    <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio">
+        <div class="container">
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="web cloud">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>AWS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Enterprise SaaS</span>
+                            <h3 class="portfolio-title">FinTech Analytics Platform</h3>
+                            <p class="portfolio-description">
+                                A comprehensive financial analytics platform processing real-time 
+                                market data for investment firms.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6 Months</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>+200% ROI</span>
+                                </div>
+                            </div>
+                            <a href="#project-1" class="portfolio-link" data-project="1">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>React Native</span>
+                                    <span>Firebase</span>
+                                    <span>HealthKit</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Health & Fitness</span>
+                            <h3 class="portfolio-title">Wellness Tracker App</h3>
+                            <p class="portfolio-description">
+                                A mobile app for tracking fitness, nutrition, and mental wellness 
+                                with AI-powered recommendations.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-download"></i>
+                                    <span>500K+ Downloads</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8 Rating</span>
+                                </div>
+                            </div>
+                            <a href="#project-2" class="portfolio-link" data-project="2">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="web design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>Vue.js</span>
+                                    <span>Laravel</span>
+                                    <span>MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">E-commerce</span>
+                            <h3 class="portfolio-title">Luxury Fashion Platform</h3>
+                            <p class="portfolio-description">
+                                A premium e-commerce platform for luxury fashion brands with 
+                                AR try-on features and personalized recommendations.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-bolt"></i>
+                                    <span>2s Load Time</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-percentage"></i>
+                                    <span>35% Conversion</span>
+                                </div>
+                            </div>
+                            <a href="#project-3" class="portfolio-link" data-project="3">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-category="cloud">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>Python</span>
+                                    <span>TensorFlow</span>
+                                    <span>Azure</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">AI/ML</span>
+                            <h3 class="portfolio-title">Predictive Maintenance System</h3>
+                            <p class="portfolio-description">
+                                AI-powered predictive maintenance system for manufacturing 
+                                equipment reducing downtime by 60%.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>99.9% Uptime</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>$2M Savings</span>
+                                </div>
+                            </div>
+                            <a href="#project-4" class="portfolio-link" data-project="4">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-item" data-category="mobile web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>Flutter</span>
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">EdTech</span>
+                            <h3 class="portfolio-title">Online Learning Platform</h3>
+                            <p class="portfolio-description">
+                                A comprehensive learning management system with live classes, 
+                                interactive content, and progress tracking.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-users"></i>
+                                    <span>100K+ Students</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-book"></i>
+                                    <span>500+ Courses</span>
+                                </div>
+                            </div>
+                            <a href="#project-5" class="portfolio-link" data-project="5">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-item" data-category="design web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-tech">
+                                    <span>React</span>
+                                    <span>GraphQL</span>
+                                    <span>Redis</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Entertainment</span>
+                            <h3 class="portfolio-title">Streaming Service Redesign</h3>
+                            <p class="portfolio-description">
+                                Complete redesign and optimization of a streaming platform 
+                                improving user engagement by 45%.
+                            </p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span>1M+ Streams</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user-plus"></i>
+                                    <span>200% Growth</span>
+                                </div>
+                            </div>
+                            <a href="#project-6" class="portfolio-link" data-project="6">
+                                View Case Study <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-load-more">
+                <button class="btn btn-secondary" id="load-more">
+                    Load More Projects
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div class="project-modals">
+        <!-- Modal 1 -->
+        <div class="project-modal" id="modal-1">
+            <div class="modal-content">
+                <button class="modal-close"><i class="fas fa-times"></i></button>
+                
+                <div class="modal-header">
+                    <span class="modal-category">Enterprise SaaS</span>
+                    <h2 class="modal-title">FinTech Analytics Platform</h2>
+                    <div class="modal-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>6 Months Development</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-user"></i>
+                            <span>Client: Global Financial Group</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>+200% ROI Achieved</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-body">
+                    <div class="modal-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-details">
+                        <div class="detail-section">
+                            <h3>Challenge</h3>
+                            <p>The client needed a real-time analytics platform to process massive 
+                                volumes of financial data and provide actionable insights for 
+                                investment decisions.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Solution</h3>
+                            <p>We developed a scalable microservices architecture using React for 
+                                the frontend, Node.js for real-time data processing, and AWS for 
+                                cloud infrastructure. The platform processes 10TB of data daily.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Technologies</h3>
+                            <div class="tech-stack-modal">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">AWS Lambda</span>
+                                <span class="tech-tag">Redshift</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Kubernetes</span>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Results</h3>
+                            <div class="results-grid">
+                                <div class="result-item">
+                                    <div class="result-number">75%</div>
+                                    <div class="result-label">Faster Analysis</div>
+                                </div>
+                                <div class="result-item">
+                                    <div class="result-number">200%</div>
+                                    <div class="result-label">ROI Increase</div>
+                                </div>
+                                <div class="result-item">
+                                    <div class="result-number">99.99%</div>
+                                    <div class="result-label">Uptime</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-footer">
+                    <a href="contact.html" class="btn btn-primary">
+                        Start Similar Project
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- More modals would be here in a real implementation -->
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Client Success Stories</h2>
+                <p class="section-subtitle">
+                    What our clients say about working with us
+                </p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">
+                            "CodeWave transformed our digital presence. Their team delivered 
+                            beyond expectations with exceptional attention to detail and 
+                            technical expertise."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>CTO, TechCorp Global</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">
+                            "The mobile app developed by CodeWave exceeded our user acquisition 
+                            targets by 150%. Their innovative approach and professionalism 
+                            were outstanding."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Dr. Sarah Johnson</h4>
+                            <p>CEO, HealthInnovate</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">
+                            "Working with CodeWave was a game-changer for our e-commerce 
+                            platform. They delivered scalable solutions that drove 35% 
+                            growth in conversions."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Robert Kim</h4>
+                            <p>Founder, EduTech Solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta cta-works">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Your Project?</h2>
+                <p class="cta-subtitle">
+                    Let's create something extraordinary together.
+                </p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    Get Started
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.svg" alt="CodeWave Logo">
+                        <div class="footer-logo-text">
+                            <span>CodeWave</span>
+                            <span>Technologies</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Transforming digital visions into reality through innovation, 
+                        excellence, and cutting-edge technology solutions.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="works.html">Our Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#custom-development">Web Development</a></li>
+                        <li><a href="services.html#mobile-development">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud-devops">Cloud Solutions</a></li>
+                        <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+                        <li><a href="services.html#digital-transformation">Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Innovation Drive, Tech Valley, CA 94000</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@codewave.tech</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeWave Technologies. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/works.js"></script>
+</body>
+</html>

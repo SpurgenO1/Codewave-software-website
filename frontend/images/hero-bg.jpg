@@ -1,0 +1,13 @@
+<!-- In your index.html, you can use this base64 image as a placeholder -->
+<!-- Or save this as hero-bg.jpg using a base64 decoder -->
+
+<!-- Here's a CSS alternative for hero background: -->
+<style>
+.hero-bg {
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e293b 100%);
+}
+</style>
